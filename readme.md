@@ -1,4 +1,4 @@
-# Judul Project
+# Superstore sales analysis
 
 ## Repository Outline
 This repo contain data and analysis of customer behavior of Superstore retail store
@@ -17,7 +17,8 @@ Seeing that retail competition getting more fiercer as the year goes on,we will 
 Get info of customer behavior and product that give most profit
 
 ## Data
-dataset url :https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+dataset url :https://www.kaggle.com/datasets/vivek468/superstore-dataset-final  
+The dataset is superstore sales ranged from 2014-2017
 
 
 ## Method
